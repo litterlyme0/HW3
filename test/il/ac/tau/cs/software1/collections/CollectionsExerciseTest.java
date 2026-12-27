@@ -78,4 +78,11 @@ class CollectionsExerciseTest {
         assertEquals(List.of(5, 4, 3, 2, 1), numbers);
         assertNotSame(numbers, sorted);
     }
+
+    @Test
+    void q15_equalRemaindersRetainTheirInputOrder() {
+        List<Integer> numbers = List.of(8, 1, 15);
+
+        assertEquals(List.of(8, 1, 15), CollectionsExercise.weirdSort(numbers, 7));
+    }
 }

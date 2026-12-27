@@ -109,8 +109,14 @@ public class Polynomial {
 	 * @post: this polynomial is not changed
 	 */
 	public Polynomial getFirstDerivation() {
-		// TODO (Question 5): implement
-		return null;
+		if (getDegree() == 0) {
+			return new Polynomial();
+		}
+		double[] derivative = new double[getDegree()];
+		for (int i = 1; i <= getDegree(); i++) {
+			derivative[i - 1] = i * coefficients[i];
+		}
+		return new Polynomial(derivative);
 	}
 
 	/*
